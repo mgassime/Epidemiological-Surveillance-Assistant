@@ -1,0 +1,170 @@
+{
+  "Measles": {
+    "English": [
+      "measles",
+      "rash",
+      "fever",
+      "fever and rash",
+      "red rash",
+      "child rash",
+      "measles symptoms"
+    ],
+    "Arabic": [
+      "حصبة",
+      "الحصبة",
+      "طفح جلدي",
+      "حرارة",
+      "حمى",
+      "حرارة مع طفح",
+      "بقع حمراء",
+      "أعراض الحصبة"
+    ],
+    "French": [
+      "rougeole",
+      "éruption cutanée",
+      "fièvre",
+      "fièvre et éruption",
+      "symptômes rougeole"
+    ],
+    "Spanish": [
+      "sarampión",
+      "sarpullido",
+      "fiebre",
+      "fiebre y sarpullido",
+      "síntomas sarampión"
+    ]
+  },
+  "Dengue": {
+    "English": [
+      "dengue",
+      "dengue fever",
+      "high fever",
+      "joint pain",
+      "body ache",
+      "low platelets",
+      "bleeding",
+      "dengue symptoms"
+    ],
+    "Arabic": [
+      "حمى الضنك",
+      "الضنك",
+      "حمى شديدة",
+      "ألم المفاصل",
+      "آلام الجسم",
+      "نقص الصفائح",
+      "نزيف",
+      "أعراض حمى الضنك"
+    ],
+    "French": [
+      "dengue",
+      "fièvre dengue",
+      "forte fièvre",
+      "douleurs articulaires",
+      "baisse des plaquettes",
+      "saignement"
+    ],
+    "Spanish": [
+      "dengue",
+      "fiebre del dengue",
+      "fiebre alta",
+      "dolor articular",
+      "plaquetas bajas",
+      "sangrado"
+    ]
+  },
+  "Cholera": {
+    "English": [
+      "cholera",
+      "watery diarrhea",
+      "acute watery diarrhea",
+      "severe diarrhea",
+      "vomiting",
+      "dehydration",
+      "cholera symptoms"
+    ],
+    "Arabic": [
+      "كوليرا",
+      "الكوليرا",
+      "إسهال مائي",
+      "إسهال شديد",
+      "قيء",
+      "جفاف",
+      "أعراض الكوليرا"
+    ],
+    "French": [
+      "choléra",
+      "diarrhée aqueuse",
+      "diarrhée sévère",
+      "vomissements",
+      "déshydratation"
+    ],
+    "Spanish": [
+      "cólera",
+      "diarrea acuosa",
+      "diarrea intensa",
+      "vómitos",
+      "deshidratación"
+    ]
+  },
+  "Acute Flaccid Paralysis": {
+    "English": [
+      "acute flaccid paralysis",
+      "sudden weakness",
+      "limb weakness",
+      "sudden paralysis",
+      "floppy limbs",
+      "child paralysis"
+    ],
+    "Arabic": [
+      "شلل رخو",
+      "شلل رخو حاد",
+      "شلل مفاجئ",
+      "ضعف مفاجئ",
+      "ضعف الأطراف",
+      "ارتخاء الأطراف",
+      "شلل الأطفال"
+    ],
+    "French": [
+      "paralysie flasque aiguë",
+      "faiblesse soudaine",
+      "faiblesse des membres",
+      "paralysie soudaine"
+    ],
+    "Spanish": [
+      "parálisis flácida aguda",
+      "debilidad repentina",
+      "debilidad en extremidades",
+      "parálisis repentina"
+    ]
+  },
+  "Hemorrhagic Fever": {
+    "English": [
+      "hemorrhagic fever",
+      "bleeding",
+      "fever bleeding",
+      "nosebleed fever",
+      "severe fever",
+      "viral hemorrhagic fever"
+    ],
+    "Arabic": [
+      "حمى نزفية",
+      "الحمى النزفية",
+      "نزيف",
+      "حمى مع نزيف",
+      "نزيف الأنف",
+      "حمى شديدة"
+    ],
+    "French": [
+      "fièvre hémorragique",
+      "saignement",
+      "fièvre avec saignement",
+      "forte fièvre"
+    ],
+    "Spanish": [
+      "fiebre hemorrágica",
+      "sangrado",
+      "fiebre con sangrado",
+      "fiebre intensa"
+    ]
+  }
+}
